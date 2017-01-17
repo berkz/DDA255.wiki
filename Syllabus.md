@@ -46,7 +46,8 @@ Assignments are announced in class and posted to our GitHub Wiki each week._
 **WEEK 1: 1/17 + 1/19**   
 TOPIC   
 * Introductions    
-* Early Art Machines, Automatons
+* Early Art Machines, Automatons  
+* Th viewing: [Dreamlands](http://whitney.org/Exhibitions/Dreamlands) at the [Whitney](http://whitney.org)  
 
 **WEEK 2: 1/24 + 1/26**   
 TOPIC   
