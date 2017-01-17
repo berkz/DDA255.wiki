@@ -17,5 +17,10 @@
 ### Assignments:  
 [Week 1 (1/17)](https://github.com/berkz/DDA255/wiki/Assignment-Week-1)  
   
+### Blogging/Web Stuff:    
+[Setting up WordPress](https://github.com/berkz/DDA255/blob/master/Week1/Word_Press.pdf)    
+[Getting Started with GitHub](https://github.com/berkz/DDA255/wiki/Getting-Started-with-GitHub)    
+[Creating a website with GitHub Pages](https://github.com/berkz/DDA255/wiki/Setting-up-GitHub-Pages)    
+  
 ###  Class Repositories:   
 Student repos will go here
