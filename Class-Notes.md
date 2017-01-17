@@ -1,1 +1,1 @@
-class notes will go here
+_This is the spot for class notes: topics discussed, in-class viewings, lots of links._
