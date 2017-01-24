@@ -1,3 +1,6 @@
+### **Whitney Blog Posts:**    
+Think about some of the ?s asked [here](https://github.com/berkz/DDA255/wiki/Class-Notes).  
+
 ### **Artist Presentations:**      
 Select an artist who you would like to research and present on, someone who has a significant body of interactive works using sculptural objects. Presentations should clock in around 20 minutes, with an emphasis on the works themselves, technically and conceptually.  Please have your selection ready for Thursday, when we will schedule the presentations dates.     
   
