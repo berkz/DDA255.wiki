@@ -22,5 +22,13 @@
 [Getting Started with GitHub](https://github.com/berkz/DDA255/wiki/Getting-Started-with-GitHub)    
 [Creating a website with GitHub Pages](https://github.com/berkz/DDA255/wiki/Setting-up-GitHub-Pages)    
   
-###  Class Repositories:   
-Student repos will go here
+###  Class Blogs + Repositories:   
+**Josh:**     
+[Blog](https://joshuacarringtonmitchell.wordpress.com/blog)    
+(Repo)        
+**Angela:**        
+[Blog](https://angeladallacqua.wordpress.com/)        
+(Repo)  
+**Sofia:**       
+[Blog](https://sofiapardillo.wordpress.com)      
+(Repo)  
