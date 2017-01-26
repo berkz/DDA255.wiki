@@ -15,8 +15,8 @@
 [Things to see](https://github.com/berkz/DDA255/wiki/Things-to-See).
 
 ### Assignments:  
-[Week 1 (1/17)](https://github.com/berkz/DDA255/wiki/Assignment-Week-1)   
-[Week 2 (1/24)](https://github.com/berkz/DDA255/wiki/Assignment-Week-2)   
+[Week 1 (1/17)](https://github.com/berkz/DDA255/wiki/Assignment-Week-1-(1.17))   
+[Week 2 (1/24)](https://github.com/berkz/DDA255/wiki/Assignment-Week-2--(1.24))   
   
 ### Blogging/Web Stuff:    
 [Setting up WordPress](https://github.com/berkz/DDA255/blob/master/Week1/Word_Press.pdf)    
