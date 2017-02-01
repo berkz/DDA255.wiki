@@ -9,24 +9,25 @@ Myrtle Hall, Room 4E-07
 Instructor: Allison Berkoy   
 Contact: aberkoy@pratt.edu     
 Office Hours by appointment    
-Class GitHub Repository: https://github.com/berkz/DDA255       
+Class GitHub Repository: https://github.com/berkz/DDA255        
   
-### BULLETIN DESCRIPTION  
-This course focuses on the theory and practice of creating discreet interactive sculptures. Students
-learn to integrate microprocessors into free-standing sculptural objects to convey meaning by
-responding to any combination of environment, data sets or viewer interaction.     
+## SEMESTER 4: OBJECT  
+
+**General semester description:**
+
+In Semester 4: Object, DDA Interactive Arts students focus on the creation of interactive sculptural objects from both software and hardware perspectives. Emphasis is put equally on building a toolset of skills, expanding historical and theoretical knowledge of the digital arts, and developing each student’s personal creative practice.    
+   
   
-### DETAILED DESCRIPTION  
-Interactive Studio II reinforces and expands upon the tools learned in DDA 253 Coding for Interactive Sculpture, DDA 254 Physical Computing, and previous Interactive Arts courses. While DDA 253 and 254 primarily focus on skills acquisition, Interactive Studio II focuses on building conceptual frameworks and further developing a creative practice within the Interactive Arts. 
-
-The course combines instructor and student-led presentations, discussions, critiques, and open studio time. The first half of the semester is organized thematically, relating to foundational interactive sculpture media and concepts. The second half of the semester will continue this thematic approach, driven by student interests relating to interactive sculpture.   Throughout the course, relevant artworks and artists will be viewed and discussed. Students will regularly present on their process and progress for largely self-directed midterm and final projects.
-
-
+## BULLETIN DESCRIPTION    
+DDA255 Interactive Studio II is required for undergraduate Digital Arts students in the Interactive Arts concentration.  Students reinforce the tools learned in Coding for Interactive Sculpture and Physical Computing by creating works in a more open-ended structure.  Emphasis is given to the conceptual development of each student’s creative practice, and to historical and theoretical issues relevant to new media art.      
+  
+## DETAILED DESCRIPTION    
+In DDA255 Interactive Studio II, students continue to develop their own studio practice through self-directed creative production.  Building on the tools learned in concurrent and previous Interactive Arts courses, students produce two open-ended projects relating to interactive sculptural objects. Throughout the course, students regularly present on their process and progress, view relevant artworks, and conduct independent research.  
 
 ## COURSE GOALS    
 This course will expand on the student’s existing programming skills by applying these skills to
 convey meaning. Finally, through the exploration of meaning in responsive objects, students
-will develop an "interactive vocabulary" that will inform their future interactive artworks.      
+will develop an "interactive vocabulary" that will inform their future interactive artworks.        
   
 ### STUDENT LEARNING OBJECTIVES    
 _Upon completing this course, the student will be able to..._  
@@ -42,36 +43,39 @@ artworks.
 ## COURSE SCHEDULE / CALENDAR  
 _The topics and schedule are subject to change as needed.   
 Assignments are announced in class and posted to our GitHub Wiki each week._  
+  
 
-**WEEK 1: 1/17 + 1/19**   
-TOPIC   
-* Introductions    
-* Early Art Machines, Automatons  
-* Th viewing: [Dreamlands](http://whitney.org/Exhibitions/Dreamlands) at the [Whitney](http://whitney.org)  
+**WEEK 1: 1/17 + 1/19**    
+* T:  Introductions     
+* Th: Viewing [Dreamlands](http://whitney.org/Exhibitions/Dreamlands) at the [Whitney](http://whitney.org)  
 
-**WEEK 2: 1/24 + 1/26**   
-TOPIC   
-* Electronic Sculptures
+**WEEK 2: 1/24 + 1/26**    
+* T: I Dig It Presentations  
+* Th:  Open Studio / Brainstorm Session 
   
 **WEEK 3: 1/31 + 2/2**   
-TOPIC   
-* Light Sculptures
+TOPIC     
+* T:  Open Studio   
+* Th:  Viewing [Take Me (I'm Yours).](http://thejewishmuseum.org/exhibitions/take-me-im-yours#about) at the [Jewish Museum](http://thejewishmuseum.org)  
   
 **WEEK 4: 2/7 + 2/9**   
-TOPIC   
-* Sensitive Sculptures   
+TOPIC    
+* T:  Open Studio    
+* Th: Artist Research Presentations  
   
 **WEEK 5: 2/14 + 2/16**   
-TOPIC    
-* Sculptures that Move and Make Noise
+TOPIC     
+* T:  Open Studio 
+* Th: Viewing [Björn Schülke: Vision Instruments](http://www.bitforms.com/exhibitions/schuelke-2017) at [Bitforms Gallery](http://www.bitforms.com)  
     
-**WEEK 6: 2/21 + 2/23**     
- TOPIC   
-* Uncertain Sculptures. Unpredictable Machines. 
+**WEEK 6: 2/21 + 2/23**        
+* T:  Open Studio   
+* Th: Topic TBD
   
-**WEEK 7: 2/28 + 3/2**     
-TOPIC   
-* TBD   
+**WEEK 7: 2/28 + 3/2**       
+TOPIC     
+* T:  Open Studio    
+* Th: Midterm Previews   
   
 **WEEK 8: 3/7 + 3/9**   (MIDTERM PROJECTS DUE)**   
 Midterm presentations / critiques          
@@ -79,28 +83,28 @@ Midterm presentations / critiques
 *** **SPRING BREAK** ***  
   
 **WEEK 9: 3/21 + 3/23**   
-TOPIC   
-* TBD
+* T:  Open Studio   
+* Th: TBD
   
 **WEEK 10: 3/28 + 3/30**   
-TOPIC   
-* TBD 
+* T:  Open Studio   
+* Th: TBD
     
 **WEEK 11: 4/4 + 4/6**   
-TOPIC   
-* TBD 
+* T:  Open Studio   
+* Th: TBD
     
-**WEEK 12: 4/11 + 4/13**   
-TOPIC   
-* TBD 
+**WEEK 12: 4/11 + 4/13**     
+* T:  Open Studio   
+* Th: TBD
   
-**WEEK 13: 4/18 + 4/20**   
-TOPIC   
-* TBD   
+**WEEK 13: 4/18 + 4/20**    
+* T:  Open Studio   
+* Th: TBD  
   
 **WEEK 14: 4/25 + 4/27**   
-TOPIC   
-* Revisiting: the Interactive Sculpture 
+* T:  Open Studio   
+* Th: TBD
   
 **WEEK 15: 5/2 + 5/4  (FINAL PROJECTS DUE)**      
 * Final Project Presentations and Critiques    
@@ -135,9 +139,9 @@ _Please bring the following to every class:_
   
 * Artist/topic presentations, demonstrating independent research and case studies.
 
-* Midterm project – a self-directed artwork exploring the topics covered in the first half of the semester.  
+* Midterm project – a self-directed artwork, building off of concepts and skills from concurrent and previous courses.  
 
-* Final project – completion of a self-directed artwork, utilizing techniques and concepts developed over the semester, supported by independent research and iterative project development.
+* Final project – a self-directed artwork, building off of skills from concurrent and previous courses, supported by independent research and iterative project development.
 
 _Assignment details will be announced and posted on our class website._    
   
