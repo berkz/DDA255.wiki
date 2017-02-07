@@ -29,10 +29,10 @@
 ###  Class Blogs + Repositories:   
 **Josh:**     
 [Blog](https://joshuacarringtonmitchell.wordpress.com/blog)    
-(Repo)        
+[Repo](https://github.com/jcmitch1013/Int2_Joshua)          
 **Angela:**        
 [Blog](https://angeladallacqua.wordpress.com/)        
-(Repo)  
+[Repo](https://github.com/angeladallacqua/IntStudio2_Angela)    
 **Sofia:**       
 [Blog](https://sofiapardillo.wordpress.com)      
-(Repo)  
+[Repo](https://github.com/sofiapardillo/Int2_Sofia)  
