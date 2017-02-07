@@ -55,27 +55,27 @@ Assignments are announced in class and posted to our GitHub Wiki each week._
   
 **WEEK 3: 1/31 + 2/2**   
 TOPIC     
-* T:  Open Studio   
+* T:  Open Studio / Brainstorm Session     
 * Th:  Viewing [Take Me (I'm Yours).](http://thejewishmuseum.org/exhibitions/take-me-im-yours#about) at the [Jewish Museum](http://thejewishmuseum.org)  
   
 **WEEK 4: 2/7 + 2/9**   
 TOPIC    
-* T:  Open Studio    
+* T:  Open Studio / Process Steps 1-2        
 * Th: Artist Research Presentations  
   
 **WEEK 5: 2/14 + 2/16**   
 TOPIC     
-* T:  Open Studio 
+* T:  Open Studio / Process Steps 3-4    
 * Th: Viewing [Björn Schülke: Vision Instruments](http://www.bitforms.com/exhibitions/schuelke-2017) at [Bitforms Gallery](http://www.bitforms.com)  
     
 **WEEK 6: 2/21 + 2/23**        
-* T:  Open Studio   
+* T:  Open Studio / Process Steps 5-6     
 * Th: Topic TBD
   
 **WEEK 7: 2/28 + 3/2**       
 TOPIC     
-* T:  Open Studio    
-* Th: Midterm Previews   
+* T:  Open Studio / Process Steps 5-6    
+* Th: Midterm Previews / Process Steps 7-8   
   
 **WEEK 8: 3/7 + 3/9**   (MIDTERM PROJECTS DUE)**   
 Midterm presentations / critiques          
