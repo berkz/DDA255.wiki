@@ -44,3 +44,8 @@ Free with Pratt ID
 
 ### EVENTS    
   
+[Teknopolis](http://www.bam.org/kids/2017/teknopolis-2017)  
+February 25- March 12, 2017  
+at [BAM](http://www.bam.org)  
+$15-25  
+  
