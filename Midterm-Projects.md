@@ -3,7 +3,9 @@ These are largely self-driven projects, engaging with the techniques and concept
 **PROJECT PARAMETERS**
 * Create an interactive artwork containing a physical sculptural object, hardware, and software.   
 * Project proposals must be approved (I will not say no to your ideas-- this is more to ensure that the project scope is appropriate for the timeframe). If you wish to deviate from the proposal, submit a proposal-change update.  
-* Blog/Document your process along the way, through text, image, and / or video (at least 1 post per week, due before Tuesday classes).
+* Blog/Document your process along the way, through text, image, and / or video (at least 1 post per week, due before Tuesday classes).   
+* Push code to your GitHub repo. Include your name, title of project, and any user instructions included as a /* comment at the top of the sketch. */ Any code borrowed or modified from another source must be attributed as // comments within the sketch.   
+
 
 **ARTIST ENGINEERING**  
 We will be following the engineering design process as a basic structure for the midterm projects. As we move through the process, we will continue to detail out the steps, translating them to an art-making process.    
@@ -33,5 +35,5 @@ The basic engineering design process includes the following steps:
 * 2/28- Summary of steps 5 and 6 due  
 * 3/2-  Project previews due    
 * 3/7- Summary of final steps due
-* 3/9- Projects due / critiques / final documentation due
-
+* 3/9- Projects due / critiques / code on GitHub   
+* 3/14- Final project documentation due 
