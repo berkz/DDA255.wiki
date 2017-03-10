@@ -35,5 +35,5 @@ The basic engineering design process includes the following steps:
 * 2/28- Summary of steps 5 and 6 due  
 * 3/2-  Project previews due    
 * 3/7- Summary of final steps due
-* 3/9- Projects due / critiques / code on GitHub   
-* 3/14- Final project documentation due 
+* 3/9- Projects due / critiques / code on GitHub     
+* 3/23- Project Iteration #2 due (incorporating critique feedback) / final project documentation due on Wiki / code due
