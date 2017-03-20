@@ -4,6 +4,34 @@ Please email with additions!_
 
 ### EXHIBITS    
 
+[Jeremy Couillard: Alien Afterlife](http://yoursmineandoursgallery.com/alien-afterlife/)  
+February 17 - April 2, 2017  
+at [Yours Mine & Ours Gallery](http://yoursmineandoursgallery.com)  
+Free      
+  
+[Paul Chan: Rhi Anima](http://www.greenenaftaligallery.com/exhibitions/paul-chan-rhi-anima)  
+March 3 - April 15, 2017     
+at [Greene Naftali Gallery](http://www.greenenaftaligallery.com)  
+Free    
+
+[Tony Oursler: Imponderable](https://www.moma.org/calendar/exhibitions/1650?locale=en)  
+Now - April 16, 2017  
+at [MoMA](https://www.moma.org)  
+Free with Pratt ID    
+  
+
+   
+[Whitney Biennial](http://whitney.org/Exhibitions/2017Biennial)  
+March 17 - June 11, 2017  
+at [Whitney Museum](http://whitney.org)  
+Free with Pratt ID   
+  
+[Lynn Hershman Leeson: Remote Controls](https://www.bridgetdonahue.nyc/exhibitions/lynn-hershman-leeson/)  
+January 27 - March 12, 2017  
+at [Bridget Donahue Gallery](https://www.bridgetdonahue.nyc)  
+Free  
+
+  
 [Björn Schülke: Vision Instruments](http://www.bitforms.com/exhibitions/schuelke-2017)  
 January 18 - February 19, 2017  
 at [Bitforms Gallery](http://www.bitforms.com)   
@@ -18,12 +46,7 @@ Free with Pratt ID
 September 16, 2016 – February 5, 2017  
 at [The Jewish Museum](http://thejewishmuseum.org)   
 $7.50 student admission  
-Pay what you wish on Thursdays 5-8 PM    
-  
-[Tony Oursler: Imponderable](https://www.moma.org/calendar/exhibitions/1650?locale=en)  
-Now - April 16, 2017  
-at [MoMA](https://www.moma.org)  
-Free with Pratt ID
+Pay what you wish on Thursdays 5-8 PM   
   
 [New York at its Core](http://thecreatorsproject.vice.com/blog/redesign-new-york-city-museum-experience)  
 Ongoing  
@@ -35,11 +58,7 @@ Ongoing
 at [Cooper Hewitt](http://www.cooperhewitt.org)  
 Free with Pratt ID    
   
-[Whitney Biennial](http://whitney.org/Exhibitions/2017Biennial)  
-March 17, 2017- June 11, 2017  
-at [Whitney Museum](http://whitney.org)  
-Free with Pratt ID   
-  
+
 
 
 ### EVENTS    
