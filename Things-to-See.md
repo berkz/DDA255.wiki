@@ -18,8 +18,15 @@ Free
 Now - April 16, 2017  
 at [MoMA](https://www.moma.org)  
 Free with Pratt ID    
+    
+[Olafur Eliasson: The  listening  dimension](http://www.tanyabonakdargallery.com/exhibitions/olafur-eliasson_9)  
+March 23 - April 22, 2017  
+at [Tanya Bonakdar Gallery](http://www.tanyabonakdargallery.com)  
+Free  
   
-
+[Doug Wheeler: PSAD Synthetic Desert III](https://www.guggenheim.org/exhibition/doug-wheeler-psad-synthetic-desert-iii-1971)  
+March 24 - August 2, 2017  
+at [Guggenheim Museum](https://www.guggenheim.org)  
    
 [Whitney Biennial](http://whitney.org/Exhibitions/2017Biennial)  
 March 17 - June 11, 2017  
