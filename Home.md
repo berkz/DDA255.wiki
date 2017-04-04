@@ -22,7 +22,7 @@
 [Week 4 (2.7)](https://github.com/berkz/DDA255/wiki/Assignment-Week-4-(2.7))   
 [Midterm Projects](https://github.com/berkz/DDA255/wiki/Midterm-Projects)   
 [Week 10 (3.28)](https://github.com/berkz/DDA255/wiki/Assignment-Week-10-(3.28))    
-[Week 11 (4.4)](https://github.com/berkz/DDA255/wiki/Assignment-Week-11-(4.4)))  
+[Week 11 (4.4)](https://github.com/berkz/DDA255/wiki/Assignment-Week-11-(4.4))
   
 ### Blogging/Web Stuff:    
 [Setting up WordPress](https://github.com/berkz/DDA255/blob/master/Week1/Word_Press.pdf)    
