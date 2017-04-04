@@ -70,7 +70,7 @@ TOPIC
     
 **WEEK 6: 2/21 + 2/23**        
 * T:  Open Studio / Process Steps 5-6     
-* Th: Topic TBD
+* Th: Project Proposal Development
   
 **WEEK 7: 2/28 + 3/2**       
 TOPIC     
@@ -83,16 +83,16 @@ Midterm presentations / critiques
 *** **SPRING BREAK** ***  
   
 **WEEK 9: 3/21 + 3/23**   
-* T:  Open Studio   
-* Th: TBD
+* T:  Open Studio / Process Step 8      
+* Th: Open Studio / Process Step 8  
   
 **WEEK 10: 3/28 + 3/30**   
-* T:  Open Studio   
-* Th: TBD
+* T:  Midterm Iteration #2 Critiques
+* Th: Viewing [Jeremy Couillard: Alien Afterlife](http://yoursmineandoursgallery.com/alien-afterlife) at [yours mine & ours gallery](http://yoursmineandoursgallery.com)    
     
 **WEEK 11: 4/4 + 4/6**   
-* T:  Open Studio   
-* Th: TBD
+* T:  Special Topic: IoT     
+* Th: Open Studio
     
 **WEEK 12: 4/11 + 4/13**     
 * T:  Open Studio   
