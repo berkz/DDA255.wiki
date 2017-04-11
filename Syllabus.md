@@ -96,11 +96,11 @@ Midterm presentations / critiques
     
 **WEEK 12: 4/11 + 4/13**     
 * T:  Open Studio   
-* Th: TBD
+* Th: Viewing [Paul Chan: Rhi Anima](http://www.greenenaftaligallery.com/exhibitions/paul-chan-rhi-anima) at [Greene Naftali Gallery](http://www.greenenaftaligallery.com) and [Olafur Eliasson: The  listening  dimension](http://www.tanyabonakdargallery.com/exhibitions/olafur-eliasson_9) at [Tanya Bonakdar Gallery](http://www.tanyabonakdargallery.com)    
   
 **WEEK 13: 4/18 + 4/20**    
 * T:  Open Studio   
-* Th: TBD  
+* Th: Concept Presentations    
   
 **WEEK 14: 4/25 + 4/27**   
 * T:  Open Studio   
