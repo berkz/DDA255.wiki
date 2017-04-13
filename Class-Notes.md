@@ -70,5 +70,15 @@ Worth the re-visit on a snack break: Oskar Schlemmer's [Das Triadische Ballet (T
 [October 21, 2016](http://losangeles.cbslocal.com/2016/10/21/cyberattack-on-internet-firm-brings-down-major-sites-including-twitter-netflix-visa/)     
 [Attack of the IoTs](https://en.wikipedia.org/wiki/2016_Dyn_cyberattack)  
 [Snowden on IoT](http://mashable.com/2017/03/14/wikileaks-snowden-interview/#Wq6_EHVx9OqC)  (We started watching around 50:50)
+     
+  
+## (4.11)  
+**More Robot Inspiration**  
+[Grey Walter-- Tortoises (1949)](https://youtu.be/lLULRlmXkKo)    
+[Parodic Machines](https://youtu.be/TymCaaGeDwQ)    
+[Ruairi Glynn-- Performative Ecologies](https://youtu.be/xvKLU2jYLaw)  
+[Leonhard Peschta--  Der Zermesser](https://youtu.be/2kRuxutzluE)     
+ 
+ 
    
  
