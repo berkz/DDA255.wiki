@@ -75,7 +75,18 @@ Free with Pratt ID
 
 
 ### EVENTS    
-  
+   
+[ITP Show](https://itp.nyu.edu/shows/spring2017/show/)  
+(Grad student showcase from Interactive Telecommunications Program at NYU)  
+May 16 - 17, 2017  
+Free  
+   
+[IDM Show](http://bxmc.poly.edu/idmshow/#about)  
+(Undergrad/grad student showcase from Integrated Digital Media program at NYU)  
+May 5, 2017  
+6-10 PM    
+Free  
+
 [Teknopolis](http://www.bam.org/kids/2017/teknopolis-2017)  
 February 25- March 12, 2017  
 at [BAM](http://www.bam.org)  
