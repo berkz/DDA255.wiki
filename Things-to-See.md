@@ -5,7 +5,7 @@ Please email with additions!_
 ### EXHIBITS    
 
     
-[Siebren Versteeg: "Reflection Eternal"](http://www.bitforms.com/exhibitions/versteeg-2017)  
+[Siebren Versteeg: Reflection Eternal](http://www.bitforms.com/exhibitions/versteeg-2017)  
 April 20 - May 28, 2017    
 at [Bitforms Gallery](http://www.bitforms.com)     
 Free   
