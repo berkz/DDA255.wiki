@@ -4,10 +4,11 @@ Please email with additions!_
 
 ### EXHIBITS    
 
-[Jeremy Couillard: Alien Afterlife](http://yoursmineandoursgallery.com/alien-afterlife/)  
-February 17 - April 2, 2017  
-at [Yours Mine & Ours Gallery](http://yoursmineandoursgallery.com)  
-Free      
+    
+[Siebren Versteeg: "Reflection Eternal"](http://www.bitforms.com/exhibitions/versteeg-2017)  
+April 20 - May 28, 2017    
+at [Bitforms Gallery](http://www.bitforms.com)     
+Free   
   
 [Paul Chan: Rhi Anima](http://www.greenenaftaligallery.com/exhibitions/paul-chan-rhi-anima)  
 March 3 - April 15, 2017     
@@ -32,6 +33,11 @@ at [Guggenheim Museum](https://www.guggenheim.org)
 March 17 - June 11, 2017  
 at [Whitney Museum](http://whitney.org)  
 Free with Pratt ID   
+    
+[Jeremy Couillard: Alien Afterlife](http://yoursmineandoursgallery.com/alien-afterlife/)  
+February 17 - April 2, 2017  
+at [Yours Mine & Ours Gallery](http://yoursmineandoursgallery.com)  
+Free    
   
 [Lynn Hershman Leeson: Remote Controls](https://www.bridgetdonahue.nyc/exhibitions/lynn-hershman-leeson/)  
 January 27 - March 12, 2017  
